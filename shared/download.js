@@ -6,7 +6,7 @@
 // (Rex's rule: the public download opens only once buying works; until then /download/ points to the waiting list).
 (function () {
   var D = window.RA_DOWNLOAD = {
-    live: true,
+    live: false,           // PAUSED Dec 13, 2026 (Rex): back on with 0.2.7, see plugin-player docs/PUBLIC_DOWNLOAD.md "Paused"
     version: "0.2.5",            // e.g. '0.2.0' (the app's own version, the release tag is 'v' + this)
     date: "November 19, 2026",               // e.g. 'November 9, 2026'
     notes: "Buy scenes for the app alone and add a few at once in the new cart, your controller can drive the mouse on Windows, and FEEDBACK tells you when it's sent.",              // the release's first line ("What's new")

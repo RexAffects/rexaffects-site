@@ -6,15 +6,15 @@
 // (Rex's rule: the public download opens only once buying works; until then /download/ points to the waiting list).
 (function () {
   var D = window.RA_DOWNLOAD = {
-    live: false,           // PAUSED Dec 13, 2026 (Rex): back on with 0.2.7, see plugin-player docs/PUBLIC_DOWNLOAD.md "Paused"
-    version: "0.2.5",            // e.g. '0.2.0' (the app's own version, the release tag is 'v' + this)
-    date: "November 19, 2026",               // e.g. 'November 9, 2026'
-    notes: "Buy scenes for the app alone and add a few at once in the new cart, your controller can drive the mouse on Windows, and FEEDBACK tells you when it's sent.",              // the release's first line ("What's new")
+    live: true,           // back on Dec 13, 2026 with 0.2.7 (was paused that afternoon; plugin-player docs/PUBLIC_DOWNLOAD.md "Paused")
+    version: "0.2.7",            // e.g. '0.2.0' (the app's own version, the release tag is 'v' + this)
+    date: "December 13, 2026",               // e.g. 'November 9, 2026'
+    notes: "Easier to read, cleaner layout.",              // the release's first line ("What's new")
     windows: {
-      file: "Plugin-Player-Setup-0.2.5.exe",             // Plugin-Player-Setup-<version>.exe
-      url: "https://github.com/RexAffects/plugin-player-releases/releases/download/v0.2.5/Plugin-Player-Setup-0.2.5.exe",              // https://github.com/RexAffects/plugin-player-releases/releases/download/v<version>/<file>
-      sha256: "be92d269d621bd095f301a487abae44fe55d002b3b21c0c5727e83366da57bba",           // of that exact file (lower-case hex, 64 characters)
-      bytes: 148600104,
+      file: "Plugin-Player-Setup-0.2.7.exe",             // Plugin-Player-Setup-<version>.exe
+      url: "https://github.com/RexAffects/plugin-player-releases/releases/download/v0.2.7/Plugin-Player-Setup-0.2.7.exe",              // https://github.com/RexAffects/plugin-player-releases/releases/download/v<version>/<file>
+      sha256: "4b3185c5275243ba8f2a262040f688291f6f5d332ab1bace9979d8d6df5f8e86",           // of that exact file (lower-case hex, 64 characters)
+      bytes: 150681592,
     },
     mac: {                  // the signed + notarized universal DMG (Apple silicon + Intel), same release
       dmg: 'Plugin-Player-0.2.5-universal.dmg',              // Plugin-Player-<version>-universal.dmg

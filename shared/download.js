@@ -6,7 +6,7 @@
 // (Rex's rule: the public download opens only once buying works; until then /download/ points to the waiting list).
 (function () {
   var D = window.RA_DOWNLOAD = {
-    live: true,           // back on Dec 13, 2026 with 0.2.7 (was paused that afternoon; plugin-player docs/PUBLIC_DOWNLOAD.md "Paused")
+    live: false,          // paused Dec 30, 2026 until the next version (Rex)
     version: "0.2.7",            // e.g. '0.2.0' (the app's own version, the release tag is 'v' + this)
     date: "December 13, 2026",               // e.g. 'November 9, 2026'
     notes: "Easier to read, cleaner layout.",              // the release's first line ("What's new")
